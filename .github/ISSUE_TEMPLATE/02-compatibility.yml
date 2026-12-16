@@ -1,0 +1,42 @@
+name: Version or loader mismatch
+description: Flag an incorrect game version, edition, loader or dependency.
+title: '[Compatibility] '
+body:
+- type: markdown
+  attributes:
+    value: This report is public. Omit personal information, access tokens and full logs. For sensitive issues, use [ModGG contact](https://modgg.com/contact).
+- type: input
+  id: page
+  attributes:
+    label: Affected ModGG page
+    placeholder: Paste the full public URL from modgg.com
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Edition and Minecraft version
+    placeholder: For example, Java Edition 1.21.1
+  validations:
+    required: true
+- type: input
+  id: loader
+  attributes:
+    label: Loader and project release
+    placeholder: Include the loader and exact file or pack version, if applicable.
+  validations:
+    required: false
+- type: textarea
+  id: mismatch
+  attributes:
+    label: What does ModGG show, and what should it say?
+    placeholder: Explain the mismatch and how you checked it.
+  validations:
+    required: true
+- type: input
+  id: evidence
+  attributes:
+    label: Source for the correction, if available
+    placeholder: Link to the creator’s release notes or documentation.
+  validations:
+    required: false
