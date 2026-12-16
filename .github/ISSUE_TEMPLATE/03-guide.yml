@@ -1,0 +1,42 @@
+name: Guide correction
+description: Suggest a correction or a missing step in a published guide.
+title: '[Guide] '
+body:
+- type: markdown
+  attributes:
+    value: This report is public. Omit personal information, access tokens and full logs. For sensitive issues, use [ModGG contact](https://modgg.com/contact).
+- type: input
+  id: page
+  attributes:
+    label: Affected ModGG page
+    placeholder: Paste the full public URL from modgg.com
+  validations:
+    required: true
+- type: input
+  id: section
+  attributes:
+    label: Which section or step?
+    placeholder: Use the heading or the step number.
+  validations:
+    required: true
+- type: input
+  id: context
+  attributes:
+    label: Relevant versions or setup
+    placeholder: Game edition, loader, operating system and launcher, if relevant.
+  validations:
+    required: false
+- type: textarea
+  id: change
+  attributes:
+    label: What would you change?
+    placeholder: Explain where the instructions fall short and what would help.
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: How can the editors check this?
+    placeholder: Add a link to documentation or the steps that reproduce the problem.
+  validations:
+    required: false
