@@ -1,0 +1,35 @@
+name: Broken or incorrect download
+description: Report a broken button, missing file or wrong destination.
+title: '[Download] '
+body:
+- type: markdown
+  attributes:
+    value: This report is public. Omit personal information, access tokens and full logs. For sensitive issues, use [ModGG contact](https://modgg.com/contact).
+- type: input
+  id: page
+  attributes:
+    label: Affected ModGG page
+    placeholder: Paste the full public URL from modgg.com
+  validations:
+    required: true
+- type: input
+  id: file
+  attributes:
+    label: Which file or button did you select?
+    placeholder: Include the file name, release version and loader if shown.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: What happened?
+    placeholder: Describe the result and what you expected. Include any public error message.
+  validations:
+    required: true
+- type: input
+  id: original
+  attributes:
+    label: Original release page, if known
+    placeholder: Link to the creator’s public release page.
+  validations:
+    required: false
